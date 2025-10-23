@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            
+        }
+        .bord{
+            border: 1px solid black;
+            padding: 19px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 300px;
+            height: 300px;
+            border-radius: 15px;
+            background-color: rgb(209, 234, 243);
+            
+        }
+        .buttondiv{
+
+            display: flex;
+            justify-content: center;
+        }
+        .head{
+            margin-bottom: 50px;
+        }
+       .otps{
+        line-height: 1;
+       }
+       .input{
+        margin-bottom: 20px;
+        padding-right: 20px;
+       }
+       .btn{
+        padding: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+        border-radius: 7px;
+       }
+    </style>
+</head>
+<body>
+    
+    <div class="div1">
+        <div class="bord">
+        <div class="head">
+            <h1>Login</h1>
+        </div>
+        <div class="otps">
+            <label for="username">Email Address:</label> <br><br>
+            <input class="input" type="email" placeholder="Enter..." name="username" id="username">
+           <br><br>
+           <div class="buttondiv">
+            <button class="btn" id="button">Send OTP</button>
+            </div>
+        </div>
+        <h4 id="genotp"></h4>
+        </div>
+    </div>
+
+    <script>
+      const button=document.getElementById("button");
+      const genotp=document.getElementById("genotp");
+      button.addEventListener("click",function(){
+        genotp.innerText="Your OTP is: " +(Math.floor(Math.random()*8999)+1000);
+      })
+
+    
+    </script>
+</body>
+</html>
